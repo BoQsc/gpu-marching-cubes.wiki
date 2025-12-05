@@ -22,7 +22,8 @@ Enable Mipmap for each terrain texture. The far away terrain becomes smooth
 
 ### FPS Capping
 `application/run/max_fps`  
-FPS capping does not benefit the gameplay performance, it's better to keep it disabled, unless you want doing other things on your computer while playing the game.   
+FPS capping does not benefit the gameplay performance.   
+It's better to keep it disabled, unless you want doing other things on your computer while playing the game.   
 <img width="852" height="458" alt="image" src="https://github.com/user-attachments/assets/52e454c5-4481-4978-b3c1-a4ee39e88e7a" />
 
 
