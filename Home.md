@@ -18,12 +18,14 @@ Poorer performance but resolves the far away terrain graininess.
 
 Higher performance  
 Enable Mipmap for each terrain texture. The far away terrain becomes smooth  
+
 <img width="372" height="1039" alt="image" src="https://github.com/user-attachments/assets/4fcf9dcb-7c22-4654-aa13-21a2acfdfa80" />
 
 ### FPS Capping
 `application/run/max_fps`  
 FPS capping does not benefit the gameplay performance.   
 It's better to keep it disabled, unless you want doing other things on your computer while playing the game.   
+
 <img width="852" height="458" alt="image" src="https://github.com/user-attachments/assets/52e454c5-4481-4978-b3c1-a4ee39e88e7a" />
 
 
