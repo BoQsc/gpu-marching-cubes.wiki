@@ -28,4 +28,9 @@ It's better to keep it disabled, unless you want doing other things on your comp
 
 <img width="852" height="458" alt="image" src="https://github.com/user-attachments/assets/52e454c5-4481-4978-b3c1-a4ee39e88e7a" />
 
+### Low processor mode  
+application/run/low_processor_mode
+It actually might be helpful, it is limiting CPU and delaying actions in the game to fit optimal performance.  
+(Tested by terrain modification, actions got delayed and FPS was also in general lower)
+
 
