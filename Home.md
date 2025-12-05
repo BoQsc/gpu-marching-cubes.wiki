@@ -31,7 +31,7 @@ It's better to keep it disabled, unless you want doing other things on your comp
 ### Low processor mode  
 `application/run/low_processor_mode`   
 This option is not about CPU, this is about general game processing.  
-It actually might be helpful, it is limiting CPU and delaying actions in the game to fit optimal performance.  
+It actually might be helpful, it is delaying actions in the game to fit optimal performance.  
 (Tested by terrain modification, actions got delayed and FPS was also in general lower)
 
 
