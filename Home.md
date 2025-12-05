@@ -12,6 +12,6 @@ and Enabling  Jolt Physics
 
 Will increase overall performance of terrain editing.
 
-### far away terrain graininess
+### Far away terrain graininess
 Poorer performance but resolves the far away terrain graininess.  
 `rendering/anti_aliasing/quality/use_taa`
