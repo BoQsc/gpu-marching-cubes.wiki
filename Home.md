@@ -35,3 +35,8 @@ It actually might be helpful, it is delaying actions in the game to fit optimal 
 (Tested by terrain modification, actions got delayed and FPS was also in general lower)
 
 
+## Exporting
+
+When exporting remember to enable binary_format/embed_pck to make all assets available.    
+<img width="650" height="65" alt="image" src="https://github.com/user-attachments/assets/20592a19-1567-4790-983f-837ff63e474a" />
+
