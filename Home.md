@@ -44,7 +44,7 @@ When exporting remember to enable binary_format/embed_pck to make all assets ava
 To reduce GPU usage from 90% GPU usage to 30% GPU usage enable these settings.  
 <img width="981" height="68" alt="image" src="https://github.com/user-attachments/assets/e00ee248-706c-448f-9aeb-dcc6ffc0b4c9" />
 
-### High Godot Editor CPU AND GPU Usage
+### Godot Editor High CPU AND GPU Usage
 https://www.reddit.com/r/godot/comments/1ph87ek/comment/nswz7x4/
 <img width="920" height="670" alt="image" src="https://github.com/user-attachments/assets/038e94e6-d282-4263-a8cf-da4bf33cf9e6" />
 
