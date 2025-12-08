@@ -40,3 +40,8 @@ It actually might be helpful, it is delaying actions in the game to fit optimal 
 When exporting remember to enable binary_format/embed_pck to make all assets available.    
 <img width="650" height="65" alt="image" src="https://github.com/user-attachments/assets/20592a19-1567-4790-983f-837ff63e474a" />
 
+### High GPU Usage on a 2017 Laptop
+To reduce GPU usage from 90% GPU usage to 30% GPU usage enable these settings.  
+<img width="981" height="68" alt="image" src="https://github.com/user-attachments/assets/e00ee248-706c-448f-9aeb-dcc6ffc0b4c9" />
+
+<img width="981" height="68" alt="image" src="https://github.com/user-attachments/assets/08bc48a2-ad6e-46ef-97be-b9459655cb05" />
