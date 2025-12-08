@@ -48,3 +48,4 @@ To reduce GPU usage from 90% GPU usage to 30% GPU usage enable these settings.
 https://www.reddit.com/r/godot/comments/1ph87ek/comment/nswz7x4/
 <img width="920" height="670" alt="image" src="https://github.com/user-attachments/assets/038e94e6-d282-4263-a8cf-da4bf33cf9e6" />
 
+<img width="995" height="791" alt="image" src="https://github.com/user-attachments/assets/d83f0925-b383-4e81-a8c2-1e84e1f69b1f" />
