@@ -49,3 +49,10 @@ https://www.reddit.com/r/godot/comments/1ph87ek/comment/nswz7x4/
 <img width="920" height="670" alt="image" src="https://github.com/user-attachments/assets/038e94e6-d282-4263-a8cf-da4bf33cf9e6" />
 
 <img width="995" height="791" alt="image" src="https://github.com/user-attachments/assets/d83f0925-b383-4e81-a8c2-1e84e1f69b1f" />
+
+### Godot Assets Library | Allow Godot Project Run without Reimport
+To allow immediately running the project without reimport: .godot folder was added as part of the project.  
+
+<img width="370" height="157" alt="image" src="https://github.com/user-attachments/assets/e9c951f3-3367-4236-a073-d3f7194a0891" />
+
+<img width="342" height="145" alt="image" src="https://github.com/user-attachments/assets/ef2f880b-02ae-4456-b49b-6ad0670d4cb9" />
