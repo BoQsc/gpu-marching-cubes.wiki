@@ -56,3 +56,7 @@ To allow immediately running the project without reimport: .godot folder was add
 <img width="370" height="157" alt="image" src="https://github.com/user-attachments/assets/e9c951f3-3367-4236-a073-d3f7194a0891" />
 
 <img width="342" height="145" alt="image" src="https://github.com/user-attachments/assets/ef2f880b-02ae-4456-b49b-6ad0670d4cb9" />
+
+
+### Gameplay camera settings  
+https://www.youtube.com/watch?v=sYpSiYOniIk
