@@ -57,6 +57,7 @@ To allow immediately running the project without reimport: .godot folder was add
 
 <img width="342" height="145" alt="image" src="https://github.com/user-attachments/assets/ef2f880b-02ae-4456-b49b-6ad0670d4cb9" />
 
+https://github.com/BoQsc/gpu-marching-cubes/blob/37-shovel-sharp-placement-of-terrain/.github/workflows/release-asset.yml
 
 ### Gameplay 3D camera settings  
 https://www.youtube.com/watch?v=sYpSiYOniIk
