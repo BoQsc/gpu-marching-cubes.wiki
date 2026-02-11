@@ -69,4 +69,8 @@ https://www.youtube.com/watch?v=sYpSiYOniIk
  https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/
 
 ## Ragdolls
-https://www.youtube.com/watch?v=zyaNpMaSaqA
+https://www.youtube.com/watch?v=zyaNpMaSaqA  
+https://quaternius.com/packs/universalanimationlibrary.html  
+https://quaternius.com/packs/universalbasecharacters.html  
+https://github.com/godotengine/godot-demo-projects/tree/master/3d/ragdoll_physics
+
