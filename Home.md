@@ -69,6 +69,9 @@ https://www.youtube.com/watch?v=sYpSiYOniIk
  https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/
 
 ## Ragdolls
+Requirements: Jolt Physics Engine.  
+Requirements: Possible increment of `physics/common/physics_ticks_per_second` above 60 for more accurate collisions.  
+ 
 https://www.youtube.com/watch?v=zyaNpMaSaqA  
 https://quaternius.com/packs/universalanimationlibrary.html  
 https://quaternius.com/packs/universalbasecharacters.html  
