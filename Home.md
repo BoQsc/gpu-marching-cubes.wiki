@@ -77,3 +77,5 @@ https://quaternius.com/packs/universalanimationlibrary.html
 https://quaternius.com/packs/universalbasecharacters.html  
 https://github.com/godotengine/godot-demo-projects/tree/master/3d/ragdoll_physics
 
+Notable mention: https://www.youtube.com/watch?v=dE5uODjap3c
+
