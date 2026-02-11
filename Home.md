@@ -70,7 +70,7 @@ https://www.youtube.com/watch?v=sYpSiYOniIk
 
 ## Ragdolls
 Requirements: Jolt Physics Engine.  
-Requirements: Possible increment of `physics/common/physics_ticks_per_second` above 60 for more accurate collisions.  
+Requirements: Increment of `physics/common/physics_ticks_per_second` above 60 for more accurate collisions.  
  
 https://www.youtube.com/watch?v=zyaNpMaSaqA  
 https://quaternius.com/packs/universalanimationlibrary.html  
