@@ -14,3 +14,72 @@ Before setup we have to check if the model was exported with extreme transforms.
 https://github.com/godotengine/godot-demo-projects/tree/master/3d/ragdoll_physics
 
 ### Using resizer script to scale back to normal size.
+
+```
+@tool
+extends Node
+
+## Drag the character's Model (e.g. Sketchfab_Scene) here.
+@export var model_node: Node3D
+
+## Drag the PhysicalBoneSimulator3D here.
+@export var bone_simulator: PhysicalBoneSimulator3D
+
+## Current interactive scale. Drag this slider to resize the character.
+@export_range(0.01, 10.0, 0.01) var character_scale: float = 1.0:
+	set(value):
+		if value == character_scale:
+			return
+		
+		# Calculate the delta between the new scale and what we currently have applied
+		var delta = value / last_applied_scale
+		_apply_delta_resize(delta)
+		
+		character_scale = value
+		last_applied_scale = value
+
+## Storage for the last scale value applied to the scene. 
+## Leave this alone unless you are manually re-baselining.
+@export var last_applied_scale: float = 1.0
+
+## Click this to reset the slider to 1.0 WITHOUT changing the scene.
+## Use this if you have manually reset your model's scale to 1.0.
+@export var reset_baseline: bool:
+	set(value):
+		if value:
+			character_scale = 1.0
+			last_applied_scale = 1.0
+			print("RagdollResizer: Baseline reset to 1.0")
+		reset_baseline = false
+
+func _apply_delta_resize(delta: float) -> void:
+	if not model_node or not bone_simulator:
+		return
+	
+	if delta == 1.0:
+		return
+
+	# 1. Scale the visual model
+	model_node.scale *= delta
+
+	# 2. Iterate through all PhysicalBone3D nodes
+	for child in bone_simulator.get_children():
+		if child is PhysicalBone3D:
+			_scale_physical_bone(child, delta)
+
+func _scale_physical_bone(bone: PhysicalBone3D, delta: float) -> void:
+	# Scale the relative offsets of the joints and bodies
+	bone.joint_offset.origin *= delta
+	bone.body_offset.origin *= delta
+	
+	# Scale child collision shapes
+	for sub_child in bone.get_children():
+		if sub_child is CollisionShape3D:
+			_scale_collision_shape(sub_child, delta)
+
+func _scale_collision_shape(shape_node: CollisionShape3D, delta: float) -> void:
+	# Scale the local offset and the node scale
+	shape_node.transform.origin *= delta
+	shape_node.scale *= delta
+
+```
