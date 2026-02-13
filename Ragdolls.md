@@ -103,3 +103,7 @@ func _scale_collision_shape(shape_node: CollisionShape3D, delta: float) -> void:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6a2e75c8-587b-4308-9ce7-642a70b3f567" />
 
 
+### Use Animation Library as scaling standard.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6f350b40-618f-4b07-82a2-83f0d19fb52a" />
+
+
