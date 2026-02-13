@@ -112,4 +112,4 @@ func _scale_collision_shape(shape_node: CollisionShape3D, delta: float) -> void:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9a78351-71e5-4dc9-b7a3-b3154a31fba8" />
 
 ### Notice that you change size of collision of physicalbone and rotate the physicalbone for rotation.
-### Notice that toe was very small physical bone that we will delete.
+### Notice that toe was very small physical bone that we will delete. Foot 
