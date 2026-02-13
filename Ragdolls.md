@@ -93,3 +93,13 @@ func _scale_collision_shape(shape_node: CollisionShape3D, delta: float) -> void:
 ### Deleting both physical bones as not important for physical skeleton collisions
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb4e3102-fdc1-4a45-970f-8d763478166a" />
 
+### Notice how spine is out of place
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42519fef-18a3-43de-adcf-13ba4b2f5271" />
+
+
+### Correct the Physical Bone spine by using Body offset
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6a2e75c8-587b-4308-9ce7-642a70b3f567" />
+
+
