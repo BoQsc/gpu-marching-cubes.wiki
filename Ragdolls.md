@@ -113,3 +113,5 @@ func _scale_collision_shape(shape_node: CollisionShape3D, delta: float) -> void:
 
 ### Notice that you change size of collision of physicalbone and rotate the physicalbone for rotation.
 ### Notice that toe was very small physical bone that we will delete. Foot 
+
+### I removed the spine since I spinned it in incorrect way and it started to be better
