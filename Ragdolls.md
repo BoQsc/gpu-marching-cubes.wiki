@@ -106,4 +106,8 @@ func _scale_collision_shape(shape_node: CollisionShape3D, delta: float) -> void:
 ### Use Animation Library as scaling standard.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6f350b40-618f-4b07-82a2-83f0d19fb52a" />
 
+### Use scaling script for approximate rescale of physical bones along with.
+
+### Setting rootscale to 0.275 resolves physical skeleton issue. (found out by comparing against animation model)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9a78351-71e5-4dc9-b7a3-b3154a31fba8" />
 
