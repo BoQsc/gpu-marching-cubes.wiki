@@ -83,3 +83,8 @@ func _scale_collision_shape(shape_node: CollisionShape3D, delta: float) -> void:
 	shape_node.scale *= delta
 
 ```
+
+### Notice of unusual bone attachment thing used for footsteps.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/08d7fb1c-ee24-4e4f-8615-4aa40538f38f" />
+
+### 
