@@ -90,3 +90,6 @@ func _scale_collision_shape(shape_node: CollisionShape3D, delta: float) -> void:
 ### Notice root joint in Physical Skeleton being not important for bones
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6e06e028-f08c-4646-bcb2-6581671b7011" />
 
+### Deleting both physical bones as not important for physical skeleton collisions
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb4e3102-fdc1-4a45-970f-8d763478166a" />
+
