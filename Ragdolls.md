@@ -9,6 +9,8 @@ Before setup we have to check if the model was exported with extreme transforms.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4fde57ba-abdd-48fc-a7a8-3b00a0822ab1" />
 
 ### Use https://quaternius.itch.io/universal-animation-library as scaling standard.
+
 ### Use ragdoll physics as test environment. (Spawn using space this ragdoll)
 https://github.com/godotengine/godot-demo-projects/tree/master/3d/ragdoll_physics
+
 ### Using resizer script to scale back to normal size.
