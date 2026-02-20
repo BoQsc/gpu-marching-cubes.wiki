@@ -80,3 +80,8 @@ https://github.com/godotengine/godot-demo-projects/tree/master/3d/ragdoll_physic
 Notable mention: https://www.youtube.com/watch?v=dE5uODjap3c
 
 ### HitPoint Weapons, PhysicalSkeleton Weapons and World Voxel Brush
+
+### git progression of the project
+`git branch --merged HEAD --sort=-committerdate`  
+https://github.com/BoQsc/gpu-marching-cubes/network
+
