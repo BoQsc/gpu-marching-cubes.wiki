@@ -253,3 +253,6 @@ for root, dirs, files in os.walk(source_dir):
 
 print("\nBATCH CONVERSION V4 COMPLETE!")
 ```
+
+### Collective 
+https://opencollective.com/europe
