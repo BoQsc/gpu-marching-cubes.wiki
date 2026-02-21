@@ -88,9 +88,12 @@ https://github.com/BoQsc/gpu-marching-cubes/network
 
 ### New weapons and assets
 
-https://3dmodelscc0.itch.io/free-cc0-guns-explosives-pack
+https://3dmodelscc0.itch.io/free-cc0-guns-explosives-pack  
+https://github.com/BoQsc/cc0-guns-explosives-pack-glb  
 
 https://3dmodelscc0.itch.io/
+
+
 
 ```
 "C:\Program Files (x86)\Steam\steamapps\common\Blender\blender.exe" --background --python guns_explosives_batch_convert.py
