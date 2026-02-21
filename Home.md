@@ -88,6 +88,8 @@ https://github.com/BoQsc/gpu-marching-cubes/network
 
 ### New weapons and assets
 
+https://www.youtube.com/watch?v=ScBt6aSEv3Y
+
 https://3dmodelscc0.itch.io/free-cc0-guns-explosives-pack  
 https://github.com/BoQsc/cc0-guns-explosives-pack-glb  
 
