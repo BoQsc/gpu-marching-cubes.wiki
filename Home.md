@@ -88,6 +88,14 @@ https://github.com/BoQsc/gpu-marching-cubes/network
 
 ### New weapons and assets
 
+Torch | https://sketchfab.com/3d-models/torch-simple-305bfb6ea73148a3bcc6e01a046596b8  
+Flashlights (CC0) | https://xnbdyz.itch.io/flashlights  
+
+Bandages  
+https://sketchfab.com/3d-models/bandage-roll-f22cd9d7523c4c85ac81faef9eaa9441  
+https://sketchfab.com/3d-models/hand-and-bandage-6af320f66f9548a997e901655ecbeb6f  
+https://sketchfab.com/3d-models/bandage-roll-dd33fad87aec468daeb0398ea4a6389f  
+
 #### Hands
 
 ### Part 1: Hands & Survival (6 Animations)
