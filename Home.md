@@ -121,6 +121,18 @@ Molotov cocktail
 
 Swing
 
+### Part 2: Melee & Tools (6 Animations)
+
+| Animation Name | Weapons Covered |
+| :--- | :--- |
+| 1. Hold Light Source | Flashlight, Torch |
+| 2. Dig (Thrust) | Shovel, Spade |
+| 3. One-Handed Swing | Bat, Pipe, Crowbar, Machete, Katana |
+| 4. One-Handed Stab | Combat Knife, Dagger, Kitchen Knife, Kunai |
+| 5. Two-Handed Chop/Mine | Pickaxe, Fire Axe, Sledgehammer, Two-Handed Axe, Warhammer |
+| 6. Two-Handed Thrust | Spear |
+
+
 https://www.youtube.com/watch?v=ScBt6aSEv3Y  
 https://www.reddit.com/r/gamedev/comments/k1l78k/new_website_for_public_domain_3d_models/
 
