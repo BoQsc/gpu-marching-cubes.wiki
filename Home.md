@@ -90,6 +90,19 @@ https://github.com/BoQsc/gpu-marching-cubes/network
 
 #### Hands
 
+### Part 1: Hands & Survival (6 Animations)
+
+| Animation Name | Description |
+| :--- | :--- |
+| 1. Idle (Raised Hand) | Simple raised hand in view, acting as a neutral base. |
+| 2. Punch | Forward strike directly from the raised hand idle. |
+| 3. Place Object | Hand extending forward to place an item from inventory. |
+| 4. Eat (Handheld) | Bring single item to mouth, bite, and lower. |
+| 5. Eat (Container) | Hold container, tilt or use other hand to scoop. |
+| 6. Heal (Bandage) | Wrap bandage around the forearm/wrist. |
+
+Bucket handling
+
 #### Guns
 ```
 Draw, Idle, Aim, Shoot, Reload, Sprint
