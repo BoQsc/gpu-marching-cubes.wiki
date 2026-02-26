@@ -88,6 +88,25 @@ https://github.com/BoQsc/gpu-marching-cubes/network
 
 ### New weapons and assets
 
+#### Hands
+
+#### Guns
+```
+Draw, Idle, Aim, Shoot, Reload, Sprint
+
+Pistol_MK (Makarov pistol)
+AK-47
+M4A1
+Shotgun
+Sniper rifle
+Frag Grenade
+Pipe bomb
+Molotov cocktail
+```
+
+#### Melee
+
+
 https://www.youtube.com/watch?v=ScBt6aSEv3Y  
 https://www.reddit.com/r/gamedev/comments/k1l78k/new_website_for_public_domain_3d_models/
 
