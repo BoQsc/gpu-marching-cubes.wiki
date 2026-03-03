@@ -157,6 +157,10 @@ https://github.com/BoQsc/cc0-guns-explosives-pack-glb
 
 https://3dmodelscc0.itch.io/
 
+### Sounds and Sfx under CC0
+
+https://www.reddit.com/r/gamedev/comments/yd2x6q/fire_weapons_sound_effects_sound_effects_download/  
+https://happysoulmusic.com/fire-weapons-sound-effects/  
 
 
 ### Collective 
