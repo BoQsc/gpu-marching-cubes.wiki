@@ -91,10 +91,18 @@ https://github.com/BoQsc/gpu-marching-cubes/network
 Torch | https://sketchfab.com/3d-models/torch-simple-305bfb6ea73148a3bcc6e01a046596b8  
 Flashlights (CC0) | https://xnbdyz.itch.io/flashlights  
 
-Bandages  
+
+Paper roll (CC0 replacement for bandages)
+https://sketchfab.com/3d-models/cc0-toilet-paper-roll-6d5284b842434413a17133f7bf259669#download
+
+Bandages (non cc0) 
 https://sketchfab.com/3d-models/bandage-roll-f22cd9d7523c4c85ac81faef9eaa9441  
 https://sketchfab.com/3d-models/hand-and-bandage-6af320f66f9548a997e901655ecbeb6f  
 https://sketchfab.com/3d-models/bandage-roll-dd33fad87aec468daeb0398ea4a6389f  
+
+CC0 Beds  
+https://plaggy.sellfy.store/p/cc0-bed2-3d/
+
 
 #### Hands
 
