@@ -165,3 +165,7 @@ https://happysoulmusic.com/fire-weapons-sound-effects/
 
 ### Collective 
 https://opencollective.com/europe
+
+
+### Other CC0 assets 
+https://loafbrr.itch.io/wood-furnitures
