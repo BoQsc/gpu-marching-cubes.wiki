@@ -169,3 +169,6 @@ https://opencollective.com/europe
 
 ### Other CC0 assets 
 https://loafbrr.itch.io/wood-furnitures
+
+### Dismemberment system tutorial  
+https://www.youtube.com/watch?v=FqOPnAvUBdM   
