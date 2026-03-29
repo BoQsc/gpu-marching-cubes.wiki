@@ -175,3 +175,6 @@ https://www.youtube.com/watch?v=FqOPnAvUBdM
 
 ### CC0 Music
 https://nihil-existentia.itch.io/free-audio-asset-collection
+
+### Alternative to zig c++ compiler for gdextension
+https://github.com/skeeto/w64devkit/releases/tag/v2.6.0
