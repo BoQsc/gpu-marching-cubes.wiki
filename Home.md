@@ -69,6 +69,9 @@ https://www.youtube.com/watch?v=sYpSiYOniIk
  https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/
 
 ## Ragdolls
+> https://github.com/BoQsc/godot-demo-projects/branches/yours
+
+
 Requirements: Jolt Physics Engine (`physics/3d/physics_engine`) for more standard stable predictable interactions.  
 Requirements: Increment of `physics/common/physics_ticks_per_second` above 60 for more accurate collisions.  
  
