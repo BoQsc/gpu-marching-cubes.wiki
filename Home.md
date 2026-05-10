@@ -184,6 +184,6 @@ https://github.com/skeeto/w64devkit/releases/tag/v2.6.0
 
 
 ## Downscaling
-Doubling the scale increases quality and sharpness of the game at a cost of performance.  
+Doubling the scale (1.0 to 2.0) increases quality and sharpness of the game at a cost of performance.  
 Featured video: https://www.[youtube.com/watch?v=YiU-WpXYxoc](https://www.youtube.com/watch?v=YiU-WpXYxoc)  
 <img width="1243" height="667" alt="image" src="https://github.com/user-attachments/assets/5551c04f-ab27-460d-97c1-1e107a5b091c" />
