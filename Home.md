@@ -190,3 +190,6 @@ Featured video:  https://www.youtube.com/watch?v=YiU-WpXYxoc
 
 <img width="999" height="929" alt="image" src="https://github.com/user-attachments/assets/16b6b45d-5e5a-4f1a-8b06-4f668c7a2d38" />
 
+
+### Possible upgrade to CC0 textures
+https://polyhaven.com/a/coast_sand_01
