@@ -194,3 +194,4 @@ Featured video:  https://www.youtube.com/watch?v=YiU-WpXYxoc
 ### Possible upgrade to CC0 textures
 https://polyhaven.com/a/coast_sand_01
 * https://polyhaven.com/a/coast_sand_rocks_02?render=FzqYdyKzmZaG1IpgKngV
+* https://polyhaven.com/textures/collection:%20smugglers_cove
