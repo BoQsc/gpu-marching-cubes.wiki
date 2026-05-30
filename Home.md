@@ -195,3 +195,5 @@ Featured video:  https://www.youtube.com/watch?v=YiU-WpXYxoc
 https://polyhaven.com/a/coast_sand_01
 * https://polyhaven.com/a/coast_sand_rocks_02?render=FzqYdyKzmZaG1IpgKngV
 * https://polyhaven.com/textures/collection:%20smugglers_cove
+
+Less known CC0 texture provider: https://polyscann.com/textures/wall-textures/  
