@@ -197,3 +197,4 @@ https://polyhaven.com/a/coast_sand_01
 * https://polyhaven.com/textures/collection:%20smugglers_cove
 
 Less known CC0 texture provider: https://polyscann.com/textures/wall-textures/  
+HDRI provider:  https://openhdri.org/  
