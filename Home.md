@@ -198,3 +198,8 @@ https://polyhaven.com/a/coast_sand_01
 
 Less known CC0 texture provider: https://polyscann.com/textures/wall-textures/  
 HDRI provider:  https://openhdri.org/  
+
+### Make steam godot.exe a synonim in windows
+```
+mklink /H godot.exe godot.windows.opt.tools.64.exe
+```
