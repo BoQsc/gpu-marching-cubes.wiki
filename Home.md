@@ -203,3 +203,18 @@ HDRI provider:  https://openhdri.org/
 ```
 mklink /H godot.exe godot.windows.opt.tools.64.exe
 ```
+
+
+
+LT
+
+Skip navigation
+Search
+
+
+
+Create
+
+
+### The long road to a million trees – Bart Wilmink – GodotCon 2026
+https://www.youtube.com/watch?v=DjNHFXtF8rs
