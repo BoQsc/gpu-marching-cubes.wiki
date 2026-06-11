@@ -218,3 +218,48 @@ Create
 
 ### The long road to a million trees – Bart Wilmink – GodotCon 2026
 https://www.youtube.com/watch?v=DjNHFXtF8rs
+
+
+### Focused project structure 
+```
+gpu-marching-cubes/
+├─ project.godot
+├─ export_presets.cfg
+├─ README.md
+├─ LICENSE
+├─ .gitattributes
+├─ .gitignore
+├─ .github/
+├─ .godot/
+├─ addons/
+├─ script_templates/
+│
+├─ project_credits/
+├─ project_notes/
+├─ project_readme/
+├─ project_license/
+├─ project_roadmap/
+├─ project_decisions/
+├─ project_status/
+│
+├─ build/
+├─ game_start/
+├─ gdextension/
+├─ models/
+├─ modules/
+├─ scripts/
+│
+├─ world_building_system/
+├─ world_greedy_meshing/
+├─ world_map_data/
+├─ world_map_generator/
+├─ world_marching_cubes/
+├─ world_performance/
+├─ world_prefabs/
+├─ world_render_prewarm/
+├─ world_runtime_reuse/
+├─ world_vegetation/
+├─ world_vehicles/
+├─ world_voxel_brush/
+└─ save_manager/
+```
