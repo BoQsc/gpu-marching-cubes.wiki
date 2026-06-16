@@ -217,9 +217,9 @@ Create
 
 
 ### The long road to a million trees – Bart Wilmink – GodotCon 2026
-https://www.youtube.com/watch?v=DjNHFXtF8rs
-
-
+https://www.youtube.com/watch?v=DjNHFXtF8rs  
+https://www.reddit.com/r/godot/comments/1u5y61t/i_wrote_my_first_devlog_a_diary_of_optimizing_a/   
+ 
 ### Focused project structure 
 ```
 gpu-marching-cubes/
