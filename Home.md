@@ -263,3 +263,9 @@ gpu-marching-cubes/
 ├─ world_voxel_brush/
 └─ save_manager/
 ```
+
+
+### Asset streaming
+
+How Rockstar fit an entire city into PlayStation 2 memory
+https://www.youtube.com/watch?v=cIbCxbrBCys
