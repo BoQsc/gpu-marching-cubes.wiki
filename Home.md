@@ -269,3 +269,7 @@ gpu-marching-cubes/
 
 How Rockstar fit an entire city into PlayStation 2 memory
 https://www.youtube.com/watch?v=cIbCxbrBCys
+
+### Voxel Rendering
+This Tiny Algorithm Can Render BILLIONS of Voxels in Real Time
+https://www.youtube.com/watch?v=ztkh1r1ioZo
