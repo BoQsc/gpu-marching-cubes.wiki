@@ -272,4 +272,6 @@ https://www.youtube.com/watch?v=cIbCxbrBCys
 
 ### Voxel Rendering
 This Tiny Algorithm Can Render BILLIONS of Voxels in Real Time
-https://www.youtube.com/watch?v=ztkh1r1ioZo
+https://www.youtube.com/watch?v=ztkh1r1ioZo  
+
+https://github.com/[DeadlockCode/voxel_ray_traversal](https://github.com/DeadlockCode/voxel_ray_traversal?tab=readme-ov-file)?tab=readme-ov-file   
