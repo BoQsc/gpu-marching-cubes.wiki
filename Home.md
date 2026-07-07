@@ -275,3 +275,7 @@ This Tiny Algorithm Can Render BILLIONS of Voxels in Real Time
 https://www.youtube.com/watch?v=ztkh1r1ioZo  
 
 https://github.com/[DeadlockCode/voxel_ray_traversal](https://github.com/DeadlockCode/voxel_ray_traversal?tab=readme-ov-file)?tab=readme-ov-file   
+
+
+### Box3D Physics Engine
+https://forum.godotengine.org/t/box3d-physics-engine/141225/5
