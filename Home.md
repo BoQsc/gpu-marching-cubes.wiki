@@ -280,3 +280,8 @@ https://github.com/[DeadlockCode/voxel_ray_traversal](https://github.com/Deadloc
 ### Box3D Physics Engine
 https://forum.godotengine.org/t/box3d-physics-engine/141225/5  
 https://www.reddit.com/r/godot/comments/1vh8bqz/box3d_physics_benchmark_vs_godot_jolt_and_rapier/  
+
+
+### CC0 Audio Sound Pack 
+
+https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
