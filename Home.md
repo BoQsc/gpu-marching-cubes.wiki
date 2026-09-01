@@ -285,3 +285,7 @@ https://www.reddit.com/r/godot/comments/1vh8bqz/box3d_physics_benchmark_vs_godot
 ### CC0 Audio Sound Pack 
 
 https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
+
+
+### Atmospheric ambience soundtracks for no music.
+https://freemusicarchive.org/music/John_Bartmann/100-ambient-atmospheric-soundtracks-straylight-drones-collection
