@@ -289,3 +289,6 @@ https://nox-sound-design.itch.io/essentials-series-sfx-nox-sound
 
 ### Atmospheric ambience soundtracks for no music.
 https://freemusicarchive.org/music/John_Bartmann/100-ambient-atmospheric-soundtracks-straylight-drones-collection
+
+### TODO: Built a Custom GPU-Driven Rendering Pipeline (10x Faster)
+https://www.youtube.com/watch?v=LzivS_KzffY
