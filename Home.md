@@ -294,3 +294,6 @@ https://freemusicarchive.org/music/John_Bartmann/100-ambient-atmospheric-soundtr
 https://www.youtube.com/watch?v=LzivS_KzffY
 
 https://www.youtube.com/watch?v=obAcK2Xv980
+
+### Multiplayer
+https://www.reddit.com/r/C_Programming/comments/1xf3ycm/just_finished_my_multiplayer_system_in_c_and/
