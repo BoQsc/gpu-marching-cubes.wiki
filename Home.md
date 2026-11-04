@@ -297,3 +297,7 @@ https://www.youtube.com/watch?v=obAcK2Xv980
 
 ### Multiplayer
 https://www.reddit.com/r/C_Programming/comments/1xf3ycm/just_finished_my_multiplayer_system_in_c_and/
+
+### CC0 Impact sounds
+https://kaino.dev/library/sfx
+https://kaino.dev/library/sfx?q=impact
