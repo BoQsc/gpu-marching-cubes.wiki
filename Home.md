@@ -301,3 +301,7 @@ https://www.reddit.com/r/C_Programming/comments/1xf3ycm/just_finished_my_multipl
 ### CC0 Impact sounds
 https://kaino.dev/library/sfx
 https://kaino.dev/library/sfx?q=impact
+
+
+### Many objects at low cost
+https://www.youtube.com/watch?v=qBPuZ-1StZc&t=1015s
